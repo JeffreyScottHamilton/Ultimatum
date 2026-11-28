@@ -2,6 +2,13 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.4] - 2026-11-28
+
+Kokonut UI and Bklit UI in the web-motion guide
+
+- `website/references/craft/web-motion/effects.md`: new "Galleries the user may name" table. Kokonut UI (MIT free set of about 116 React, Tailwind and Motion parts, many for AI chat; installs with the shadcn CLI, so ask first; never copy the paid Pro set) and Bklit UI (MIT animated charts on shadcn/ui). Both were checked on 2026-11-28 from their homepages and GitHub licences.
+- `index.md` no longer says Kokonut UI could not be reached.
+
 ## [0.5.3] - 2026-11-28
 
 Launch videos animated in code

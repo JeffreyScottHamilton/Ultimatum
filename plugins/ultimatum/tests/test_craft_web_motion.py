@@ -131,6 +131,12 @@ class CraftWebMotion(unittest.TestCase):
                 for m in EMAIL.finditer(text):
                     self.assertTrue(EXAMPLE.search(m.group(0)), f"real-looking email: {m.group(0)}")
 
+    def test_galleries_listed_with_licences(self):
+        text = (CRAFT / "effects.md").read_text(encoding="utf-8")
+        for needle in ("kokonutui.com", "bklit.com", "MIT", "Pro is paid", "ask first"):
+            with self.subTest(needle=needle):
+                self.assertIn(needle, text)
+
     @unittest.skipUnless(SOURCE.is_dir(), "source checkout not present (set WEB_MOTION_SOURCE)")
     def test_copy_check_passes(self):
         res = subprocess.run([sys.executable, str(REPO / "tools" / "copy_check.py"), str(CRAFT), str(SOURCE)],

@@ -1,6 +1,6 @@
 # Showpiece effects
 
-Read when the brief asks for a "wow" detail (a glowing card, a beam around a border, a shimmering button, a logo marquee, a counting number) or when the user points at a component gallery such as Kokonut UI or Magic UI. The table of effects with their rules is `../../../../../data/craft/web-motion/effects.csv`.
+Read when the brief asks for a "wow" detail (a glowing card, a beam around a border, a shimmering button, a logo marquee, a counting number) or when the user points at a component gallery such as Kokonut UI, Bklit UI (animated charts) or Magic UI. The table of effects with their rules is `../../../../../data/craft/web-motion/effects.csv`.
 
 ## Rules first
 
@@ -40,4 +40,14 @@ When the user shares a gallery link:
 3. Write it from the recipe above in the project's stack.
 4. If the user wants the gallery's own code, read its licence first, keep the notice, and say so in the report.
 
-Kokonut UI (kokonutui.com) and Magic UI (magicui.design) are React and Tailwind galleries of this kind. We could not open either site from the build session, so check their current licence pages yourself.
+## Galleries the user may name
+
+Checked on 2026-11-28 from each homepage and its GitHub repository. Licences and prices change, so check again before copying.
+
+| Gallery | What it has | Licence | Notes |
+|---|---|---|---|
+| Kokonut UI (kokonutui.com, kokonut-labs/kokonutui) | About 116 React, Tailwind and Motion parts: AI chat parts (input, model picker, tool calls, checkout, context meter), plus buttons, cards, inputs, text effects and backgrounds | MIT for the free set | Installs with the shadcn CLI as `@kokonutui/<name>`, which adds a file and packages to the project, so ask first. Kokonut UI Pro is paid: never copy Pro parts or templates. |
+| Bklit UI (bklit.com, bklit/bklit-ui) | Animated charts on shadcn/ui: area, bar, pie, ring, radar, gauge, heatmap, choropleth and more | MIT (the bklit/bklit analytics app is a separate repository with no clear licence) | Use it for a chart that animates in on a landing page or dashboard. Keep the data real and the chart readable without the motion. |
+| Magic UI (magicui.design) | React and Tailwind effects of the kinds in the table above | Not checked | Check its licence page before copying. |
+
+Pick the gallery part that matches the effect from the table, copy only from the free MIT set, keep its licence notice in the file, and say in the report which part came from where.

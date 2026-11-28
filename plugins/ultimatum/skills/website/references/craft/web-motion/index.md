@@ -4,7 +4,7 @@ Read first when a site needs scroll-driven motion, a library choice (Motion, ani
 
 House rules win. On marketing pages, where motion may appear and how long it runs come from `../taste/motion.md`, and the bans in `../../website/design-rules.md` still hold (no blob or aurora glow behind a hero, for one). For product UI timing and springs, `../emil-motion/index.md` goes deeper.
 
-Written in our own words from reading the MIT-licensed source of Motion (motiondivision/motion, commit 6390e6d, v14.14.0) and anime.js (juliangarnier/anime, commit 01b81be, v4.5.0). No source text or code is copied. The motion.dev, animejs.com, manus.im, Kokonut UI and Magic UI sites were not reachable from the build session, so nothing here is taken from their pages; effect names are common terms.
+Written in our own words from reading the MIT-licensed source of Motion (motiondivision/motion, commit 6390e6d, v14.14.0) and anime.js (juliangarnier/anime, commit 01b81be, v4.5.0). No source text or code is copied. The motion.dev, animejs.com, manus.im and Magic UI sites were not reachable from the build session, so nothing here is taken from their pages; effect names are common terms. Kokonut UI and Bklit UI were checked on 2026-11-28 (homepage and GitHub licence only) and are listed in `effects.md`.
 
 - `pick-a-tool.md`: CSS, Motion, anime.js or GSAP: which one for this job, and what does each cost?
 - `motion-recipes.md`: how do I do reveals, scroll progress, parallax, shared layout and exits with Motion?
