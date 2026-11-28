@@ -166,6 +166,24 @@ class TestSocialSkillFiles(unittest.TestCase):
         self.assertTrue((self.SKILL / "SKILL.md").read_text().startswith("---\nname: social-media\n"))
         self.assertIn("social-media", (ROOT / "skills" / "work" / "SKILL.md").read_text())
 
+    def test_launch_video_guide_and_prompt(self):
+        skill = (self.SKILL / "SKILL.md").read_text()
+        self.assertIn("references/launch-video.md", skill)
+        guide = (self.SKILL / "references" / "launch-video.md").read_text()
+        self.assertTrue(guide.splitlines()[2].startswith("Read this when"))
+        self.assertIn("data/video/launch-prompt.md", guide)
+        self.assertIn("end your turn", guide)
+        prompt = (ROOT / "data" / "video" / "launch-prompt.md").read_text()
+        self.assertGreaterEqual(prompt.count("{{"), 10)
+        self.assertIn("Stop and show it", prompt)
+        self.assertIn("Show only what the product really does", prompt)
+
+    def test_launch_video_routes_to_social(self):
+        for task in ("make a launch video for my app with Remotion",
+                     "product announcement video for X with HyperFrames"):
+            with self.subTest(task=task):
+                self.assertEqual(route.decide(task, root=None)["workflow"], "social-media")
+
     def test_every_plan_code_is_documented(self):
         src = (ROOT / "scripts" / "ultlib" / "posts.py").read_text()
         doc = (self.SKILL / "references" / "checker.md").read_text()

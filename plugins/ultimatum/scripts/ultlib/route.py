@@ -61,6 +61,7 @@ _SOCIAL_RE = re.compile(r"\b(social[ -]media(?! (?:icons?|links?|buttons?|share|
                         r"(?:instagram|insta|ig|tiktok|linkedin|facebook|fb|pinterest|threads|twitter|youtube|x) "
                         r"(?:posts?|reels?|captions?|carousels?|content|campaign|calendar|strategy|hooks?|bio|pins?|"
                         r"shorts?|threads?|videos?)|reels|tiktoks|tweets?|youtube shorts|content calendar|"
+                        r"(?:product )?(?:launch|announcement) (?:videos?|films?|trailers?)|"
                         r"posting (?:schedule|calendar|plan|rate)|hashtags?|hook (?:variants?|types?)|short[ -]form video)\b",
                         re.I)
 _PREFIX_RE = re.compile(r"^\s*(fast|deep)\s*:\s*", re.I)

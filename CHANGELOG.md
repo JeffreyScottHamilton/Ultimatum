@@ -2,6 +2,14 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.3] - 2026-11-28
+
+Launch videos animated in code
+
+- Social media skill: new step 3c and guide `references/launch-video.md`. It covers starting from one to three reference videos the user saves (pace measured with `ult video measure`), picking HyperFrames or Remotion (with a note to check Remotion's company licence), building from the product's real components before any library, a storyboard the user approves before the build, and rounds of scene-by-scene feedback with checks after each render.
+- New fill-in brief `data/video/launch-prompt.md`: the job, references, tool and parts, story shape, motion rules, sound and steps, with a stop for storyboard approval.
+- Routing: "launch video", "announcement video" and similar now open the social media workflow.
+
 ## [0.5.2] - 2026-11-28
 
 Website motion references and a scroll-driven hero from generated media
