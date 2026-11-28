@@ -1,0 +1,16 @@
+/* Scroll-scrubbed hero: a tall section with a sticky stage. Without JS or with reduced motion it is a normal hero. */
+.scrub { position: relative; height: var(--scrub-length, 300vh); }
+.scrub__stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; place-items: end start; }
+.scrub__media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* A scrim keeps the copy readable whatever frame is showing. */
+.scrub__stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(0 0 0 / .55), transparent 55%); pointer-events: none; }
+.scrub__copy { position: relative; z-index: 1; max-width: 40rem; padding: clamp(1.5rem, 5vw, 4rem); color: #fff; }
+.scrub__cta { display: inline-block; min-height: 44px; padding: .75rem 1.25rem; background: #fff; color: #111; border-radius: .5rem; text-decoration: none; }
+.scrub__note { position: absolute; z-index: 1; right: 1rem; bottom: .75rem; margin: 0; font-size: .75rem; color: rgb(255 255 255 / .8); }
+/* Static fallback: the class is set by the script, and the media query covers the no-JS case. */
+.scrub.is-static { height: auto; }
+.scrub.is-static .scrub__stage { position: relative; }
+@media (prefers-reduced-motion: reduce) {
+  .scrub { height: auto; }
+  .scrub__stage { position: relative; }
+}

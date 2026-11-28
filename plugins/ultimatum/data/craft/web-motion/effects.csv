@@ -1,0 +1,12 @@
+effect,allowed_on,how,still_version,limit,file
+spotlight card,tech and developer pages,radial gradient at pointer position set from pointermove,light centred and still,one grid per page,effects.md
+border beam,tech and developer pages,conic gradient on a masked border with a rotating angle property,plain border,one card,effects.md
+shimmer button,tech and developer pages,gradient position swept across the main button every few seconds,solid button,one button,effects.md
+gradient text,any page kind,two-stop gradient clipped to a heading with a solid colour fallback,solid colour,one heading; no purple-to-blue,effects.md
+marquee,any page kind,duplicated row translated by -50 percent in a linear loop,wrapped still row,one row; pause on hover and focus,effects.md
+number ticker,tech and developer pages,count up once on enter with the final number in the HTML,final number,under one second; tabular figures,effects.md
+bento hover,tech and developer pages,hovered tile lifts and its media plays while others dim slightly,still tiles,one grid,effects.md
+scroll text reveal,any page kind,words go from faint to full as the reader scrolls past,full contrast text,one statement,effects.md
+tilt,tech and gaming pages,card rotates toward the pointer in 3D,flat card,6 to 8 degrees; none on touch,effects.md
+backlight,dark sections with media,blurred scaled copy of the media's own poster behind its frame at low opacity,no glow,never behind the hero headline,effects.md
+scroll scrubbed video,pages that allow a moving hero,video time follows scroll through a tall sticky section,poster and normal height,one per page; under 24 s,scroll-hero.md

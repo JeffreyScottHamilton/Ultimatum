@@ -2,6 +2,15 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.2] - 2026-11-28
+
+Website motion references and a scroll-driven hero from generated media
+
+- New website craft set `skills/website/references/craft/web-motion/`, written in our own words after reading Motion (motion.dev) and anime.js: picking a tool, Motion and anime.js recipes, showpiece effects with their still versions, the calm agent-product look, and two hero guides.
+- New `ult webmedia` (local, no network; `prep` needs ffmpeg): `plan` checks a generated-hero plan (consent, AI label, frames, sizes), `prompts` writes image and first/last-frame transition prompts to paste into a generator the user runs in their own account (such as Google Flow), `prep` encodes the clip for scrubbing (every frame a keyframe, metadata at the front, a poster and a small-screen size), and `check` tests the encoded files and the page that uses them.
+- Starter `data/craft/web-motion/scroll-hero/`: a sticky hero whose video follows the scroll, with a still image under reduced motion. Tables `libraries.csv` and `effects.csv`. Scrubbing was checked in Chromium at 375 and 1280 px; it needs a server that answers range requests.
+- Coverage note `docs/plans/coverage/web-motion.md`; credits for Motion and anime.js.
+
 ## [0.5.1] - 2026-11-27
 
 Video styles and editing for the social media workflow

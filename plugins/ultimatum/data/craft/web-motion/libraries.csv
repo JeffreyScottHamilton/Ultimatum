@@ -1,0 +1,17 @@
+job,tool,url,use_when,skip_when,file
+reveal on enter,CSS scroll timeline,https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline,a fade or lift as sections enter and the page must stay light,the effect must work the same in every browser today,pick-a-tool.md
+page and state crossfade,CSS view transitions,https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API,moving between pages or states with a shared element,the move needs physics or a gesture,pick-a-tool.md
+react enter and exit,Motion AnimatePresence,https://motion.dev/docs,a React list or panel must animate out before it unmounts,the project is a plain page,motion-recipes.md
+shared element move,Motion layoutId,https://motion.dev/docs,a card grows into a detail view in React,a view transition already covers it,motion-recipes.md
+scroll progress value,Motion useScroll and scroll,https://motion.dev/docs,a value or a video time must follow scroll,CSS scroll timeline can do it alone,motion-recipes.md
+spring press and hover,Motion springs,https://motion.dev/docs,a press or drag should carry velocity,a plain CSS transition feels right,motion-recipes.md
+sequenced intro,anime.js timeline,https://animejs.com/documentation,several steps must run in a set order with overlaps,one transition is enough,anime-recipes.md
+grid ripple,anime.js stagger,https://animejs.com/documentation,many items should start in a wave,the group is small or the page is product UI,anime-recipes.md
+scroll synced animation,anime.js onScroll,https://animejs.com/documentation,a plain page needs an animation or timeline tied to scroll,Motion is already on the page,anime-recipes.md
+logo line draw,anime.js createDrawable,https://animejs.com/documentation,an SVG logo or single line should draw itself,many lines would draw at once,anime-recipes.md
+shape morph,anime.js morphTo,https://animejs.com/documentation,one icon or shape turns into another,the shapes have very different point counts,anime-recipes.md
+split headline,anime.js splitText,https://animejs.com/documentation,one headline should reveal by word or letter,it is body text,anime-recipes.md
+cleanup and media queries,anime.js createScope,https://animejs.com/documentation,animations must revert on unmount or react to reduced motion,never; always scope anime.js work,anime-recipes.md
+long scripted scroll scenes,GSAP ScrollTrigger,https://gsap.com/docs/v3/Plugins/ScrollTrigger/,the project already uses GSAP,another scroll library is on the page,pick-a-tool.md
+scroll scrubbed video,our scroll-hero starter,https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime,a hero clip should play with scroll and no library is wanted,the clip adds nothing the headline does not,scroll-hero.md
+generated key images and clips,Google Flow with Veo,https://labs.google/flow,the user agreed to the tool and its cost and the hero is a visual idea,the hero must show the real product or real people,generated-hero.md

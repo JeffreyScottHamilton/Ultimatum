@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scroll hero starter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The poster is the first paint: preload it so it counts for LCP, not the video. -->
+  <link rel="preload" as="image" href="media/hero-poster.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="scroll-hero.css">
+</head>
+<body>
+  <!-- A WebM copy (prep --webm) goes in a <source> before the MP4, but only when it is the smaller file. -->
+  <!-- Replace "hero" with the name in your manifest. The section's height is the scroll distance. -->
+  <section class="scrub" data-scrub data-mobile-src="media/hero-720.mp4" style="--scrub-length: 300vh">
+    <div class="scrub__stage">
+      <video class="scrub__media" muted playsinline preload="auto"
+             poster="media/hero-poster.jpg" aria-label="Describe the hero in one sentence">
+        <source src="media/hero.mp4" type="video/mp4">
+      </video>
+      <div class="scrub__copy">
+        <h1>Your headline stays readable over every frame</h1>
+        <p>One line that says what the visitor gets.</p>
+        <a class="scrub__cta" href="#start">Get started</a>
+      </div>
+      <p class="scrub__note">Imagery generated with AI.</p>
+    </div>
+  </section>
+  <main id="start"><p>The rest of the page.</p></main>
+  <script src="scroll-hero.js" defer></script>
+</body>
+</html>

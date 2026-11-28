@@ -6,6 +6,7 @@ For the full craft layer (page plans, heroes, sections, motion, grounds, quality
 For floor and gate checks, page shapes, hero postures and themes, read `../craft/hallmark/index.md`.
 For design audits, plan reviews and QA runs, read `../craft/design-review-qa/index.md`.
 For motion on product UI (timing, springs, gestures, review, mobile web), read `../craft/emil-motion/index.md`.
+For scroll-driven motion, Motion or anime.js recipes, showpiece effects, the calm agent-product look, and a hero made from generated images and a transition clip that plays as the visitor scrolls (`ult webmedia`), read `../craft/web-motion/index.md`.
 For explanatory isometric figures (how a product or process works), read `../craft/anatomy/index.md`.
 For audits with a score, critique, hardening, interface copy, refine moves, adapting to other contexts and native iOS or Android rules, read `../craft/impeccable/index.md`.
 For a logo, favicons, app icons and a small identity kit (cards, signs, social images), read `../craft/identity/index.md`.
