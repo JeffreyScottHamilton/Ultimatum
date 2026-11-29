@@ -196,6 +196,20 @@ class TestSocialSkillFiles(unittest.TestCase):
             with self.subTest(task=task):
                 self.assertEqual(route.decide(task, root=None)["workflow"], "social-media")
 
+    def test_remake_guide_and_routing(self):
+        self.assertIn("references/remake.md", (self.SKILL / "SKILL.md").read_text())
+        self.assertIn("references/remake.md", (self.SKILL / "references" / "ecommerce.md").read_text())
+        guide = (self.SKILL / "references" / "remake.md").read_text()
+        self.assertTrue(guide.splitlines()[2].startswith("Read this when"))
+        for needle in ("Do not download", "Wait for a yes", "Never repeat a paid call",
+                       "three new versions", "No real people", "ult video measure", "ai_generated"):
+            with self.subTest(needle=needle):
+                self.assertIn(needle, guide)
+        for task in ("replicate this video for my product https://www.tiktok.com/@x/video/1",
+                     "remake this reel for my shopify store"):
+            with self.subTest(task=task):
+                self.assertEqual(route.decide(task, root=None)["workflow"], "social-media")
+
     def test_every_plan_code_is_documented(self):
         src = (ROOT / "scripts" / "ultlib" / "posts.py").read_text()
         doc = (self.SKILL / "references" / "checker.md").read_text()

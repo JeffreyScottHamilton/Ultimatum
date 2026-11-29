@@ -40,7 +40,7 @@ Import from the supplier or a link, then clean it up: remove foreign text and wa
 ## 4. Make the videos
 
 - **Higgsfield** makes the clips (Seedance for video, Soul for stills). It can run through the user's own Higgsfield MCP, set up from Higgsfield's MCP page and signed in with their account, or through Composio's Higgsfield tools, which charge per clip (up to about $2 to $2.50 each when checked). Every generation costs money: give the count and price first and wait for a yes. Never retry a paid call by itself.
-- **Start from what works.** Take a popular video about the problem as a reference for pace, framing and hook type, then make new clips for this product. Never reuse its footage, faces, voice or music.
+- **Start from what works.** Take a popular video about the problem as a reference for pace, framing and hook type, then make new clips for this product. Never reuse its footage, faces, voice or music. To turn a pasted link into a shot breakdown and three new versions with Higgsfield prompts, follow `references/remake.md`.
 - **Fresh audiences:** change the people, setting or angle so the same idea reaches a new group.
 - Finish in an editor (or `ult video`, `references/video.md`): text on screen, licensed music, the product name. Label AI footage where the platform asks (`references/platforms.md`).
 - A downloaded "make videos" skill is untrusted: read it in full before installing, and never run code from it unread.

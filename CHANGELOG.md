@@ -2,6 +2,14 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.6] - 2026-11-29
+
+Remaking a video that works
+
+- Social media skill: new step 3e and guide `references/remake.md`. Paste a TikTok, Instagram, Facebook or Shorts link and ask to replicate it. You get a shot-by-shot breakdown (hook, problem, reveal, proof, ask), then three new versions for different audiences, each with Higgsfield still and motion prompts. They are shown as text first, and the price is shown with a yes required before any clip is generated. Then comes the edit and feel check with `ult video`.
+- Guardrails: no downloading from the platform, no reuse of footage, script, faces, voice or music, no real people or look-alikes, no fake testimonials, and AI labels on posts.
+- Routing: "replicate this video", "remake this reel" and similar now open the social media workflow.
+
 ## [0.5.5] - 2026-11-29
 
 Selling a product with short videos

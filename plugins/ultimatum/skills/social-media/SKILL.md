@@ -29,6 +29,7 @@ Read `brand/brand.md` and `.ultimatum/brief.md` if they exist. Then pick the ste
 | 3b. Edit video | samples picked, `ult video check` clean, rendered, `ult video feel` clean or 3 rounds tried | `references/video.md`, `references/styles.md` |
 | 3c. Launch video | reference notes, approved storyboard, rendered, feedback rounds done | `references/launch-video.md` |
 | 3d. Sell a product | store connected, product scored 8+/10, videos approved, cut-or-scale rule set | `references/ecommerce.md` |
+| 3e. Remake a video | breakdown written, three new versions approved, price agreed, rendered, feel check done | `references/remake.md` |
 | 4. Check | `ult posts plan` has no blockers; finished files pass `ult posts check`; review list done | `references/review.md`, `references/platforms.md` |
 | 5. Approve and hand over | the user said yes to this batch; calendar or drafts handed over | `references/publish.md` |
 | 6. Results | numbers read at about 48 hours, next hook chosen, learning logged | `references/results.md` |
