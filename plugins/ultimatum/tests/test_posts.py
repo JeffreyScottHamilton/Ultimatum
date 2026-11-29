@@ -184,6 +184,18 @@ class TestSocialSkillFiles(unittest.TestCase):
             with self.subTest(task=task):
                 self.assertEqual(route.decide(task, root=None)["workflow"], "social-media")
 
+    def test_ecommerce_guide_and_routing(self):
+        self.assertIn("references/ecommerce.md", (self.SKILL / "SKILL.md").read_text())
+        guide = (self.SKILL / "references" / "ecommerce.md").read_text()
+        self.assertTrue(guide.splitlines()[2].startswith("Read this when"))
+        for needle in ("different login", "never into chat", "wait for a yes", "8 or more", "Higgsfield"):
+            with self.subTest(needle=needle):
+                self.assertIn(needle, guide)
+        for task in ("help me find a winning product for dropshipping",
+                     "product research for my shopify store"):
+            with self.subTest(task=task):
+                self.assertEqual(route.decide(task, root=None)["workflow"], "social-media")
+
     def test_every_plan_code_is_documented(self):
         src = (ROOT / "scripts" / "ultlib" / "posts.py").read_text()
         doc = (self.SKILL / "references" / "checker.md").read_text()

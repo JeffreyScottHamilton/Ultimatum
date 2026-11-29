@@ -2,6 +2,14 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.5] - 2026-11-29
+
+Selling a product with short videos
+
+- Social media skill: new step 3d and guide `references/ecommerce.md`. Store, then product, then videos, then post and test, then cut or scale by the numbers. It has a 10-point product score (emotional hook, urgent problem, proof it spreads, margin, easy to show), Higgsfield video generation with a price shown and a yes before each paid batch, and daily numbers that decide what to cut.
+- Four ways to connect a Shopify store that sits on a different login: add this login as staff, Claude's Shopify connector signed in with the store's login, Composio with a custom app token typed only into Composio, or a store app such as AutoDS. Tokens never go in chat or the repo.
+- Routing: "dropshipping", "winning product", "product research" and similar now open the social media workflow.
+
 ## [0.5.4] - 2026-11-28
 
 Kokonut UI and Bklit UI in the web-motion guide
