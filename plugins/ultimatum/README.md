@@ -47,7 +47,7 @@ It prints only the reference files that combination needs and their size, so Cla
   - `ult usage report` and `ult improve`: the efficiency coach. It reviews your local Claude Code transcripts, finds avoidable token use, and tracks whether each change actually helped.
 - **A browser check** (`scripts/ult-browser.mjs`): uses Playwright for viewports, real interactions, console errors, and accessibility checks. It runs axe-core if installed and built-in checks otherwise.
 - **Shared skills** read only when needed: `design`, `coding` (plus short guides such as `guides/website.md`), `review` and `release`. All workflows follow one set of shared defaults (`shared/defaults.md`). `/ultimatum:style` can copy those defaults into your own `CLAUDE.md` for normal chats; `ult style remove` undoes it exactly.
-- **Management commands** that cost nothing until you type them: `/ultimatum:status`, `setup`, `sync`, `learn`, `skills`, `budget`, `eval`, `doctor`, `rollback`, `migrate`.
+- **Management commands** that cost nothing until you type them: `/ultimatum:status`, `setup`, `sync`, `learn`, `skills`, `budget`, `eval`, `doctor`, `rollback`, `migrate`, `head-start` (a daily cloud scheduled task that starts your 5-hour usage window early, so it resets earlier).
 - **Five subagents**:
   - `ultimatum:scout`: fast, read-only searching.
   - `ultimatum:worker` (Haiku by default): one owned slice of large work, run in parallel with other slices. Small and medium changes are made directly in the main chat, which is cheaper than starting a new agent.

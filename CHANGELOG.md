@@ -2,6 +2,14 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.7] - 2026-12-02
+
+Head Start: begin the usage window early
+
+- New management command `/ultimatum:head-start`. It asks when you want your 5-hour usage window to reset (default 10:30 am) and your time zone. Then it makes one daily cloud scheduled task named "Head Start", 5 hours earlier at the exact minute you gave, as `CRON_TZ=<zone> <min> <hour> * * *`. Its prompt is "Reply with only the single word: Ready. Use no tools."
+- It checks your scheduled tasks first and updates an existing "Head Start" rather than making a second one. `/ultimatum:head-start off` pauses it and `/ultimatum:head-start status` shows the next run.
+- No hooks, network calls, telemetry or dependencies. It loads nothing until you type it.
+
 ## [0.5.6] - 2026-11-29
 
 Remaking a video that works
