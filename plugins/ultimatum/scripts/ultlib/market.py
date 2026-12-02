@@ -353,7 +353,7 @@ def check_site(paths, kind=None):
         if head["description"]:
             seen_d.setdefault(head["description"].lower(), []).append(str(f))
     for label, seen in (("title", seen_t), ("description", seen_d)):
-        for value, where in seen.items():
+        for where in seen.values():
             if len(where) > 1:
                 report.append(finding("warn", f"duplicate-{label}", f"Same {label} on {len(where)} pages: {', '.join(where)}", where[0]))
     return files, report

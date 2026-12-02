@@ -238,7 +238,7 @@ def render(spec, base, theme="auto"):
         for o in q["options"]:
             oid = str(o["id"])
             label = str(o["label"])
-            out.append(f'<label class="opt">')
+            out.append('<label class="opt">')
             out.append(f'<input type="{kind}" name="{e(qid)}" value="{e(oid)}">')
             if o.get("image"):
                 alt = str(o.get("alt") or label)
