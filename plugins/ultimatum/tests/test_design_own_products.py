@@ -56,7 +56,7 @@ APP_PATTERNS = {"Sign-up Page", "Pricing Tiers Page", "Dashboard Overview", "Che
 
 class TestOwnProducts(UltCase):
     def test_csv_matches_a_fresh_build(self):
-        for mod, name in ((build_products, "build_products.py"), (build_landing, "build_landing.py")):
+        for _mod, name in ((build_products, "build_products.py"), (build_landing, "build_landing.py")):
             p = subprocess.run([sys.executable, str(REPO / "tools" / name), "--check"],
                                capture_output=True, text=True)
             self.assertEqual(p.returncode, 0, p.stdout + p.stderr)

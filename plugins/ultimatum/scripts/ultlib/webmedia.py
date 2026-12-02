@@ -31,9 +31,9 @@ def _load_json(path: Path) -> dict:
     try:
         d = json.loads(path.read_text(encoding="utf-8"))
     except FileNotFoundError:
-        raise EditError(f"{path}: not found")
+        raise EditError(f"{path}: not found") from None
     except json.JSONDecodeError as e:
-        raise EditError(f"{path}: not valid JSON ({e.msg}, line {e.lineno})")
+        raise EditError(f"{path}: not valid JSON ({e.msg}, line {e.lineno})") from e
     if not isinstance(d, dict):
         raise EditError(f"{path}: expected a JSON object")
     return d
