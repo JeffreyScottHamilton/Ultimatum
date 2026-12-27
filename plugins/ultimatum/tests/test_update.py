@@ -16,7 +16,7 @@ class UpdateCase(UltCase):
         super().setUp()
         self.home = self.tmp / "home"
         self.home.mkdir()
-        patcher = mock.patch.dict(os.environ, {"HOME": str(self.home)})
+        patcher = mock.patch.dict(os.environ, {"HOME": str(self.home), "USERPROFILE": str(self.home)})
         patcher.start()
         self.addCleanup(patcher.stop)
         for k in ("ULTIMATUM_OBSERVE", "ULTIMATUM_STATE_DIR", "CLAUDE_CONFIG_DIR"):

@@ -62,3 +62,12 @@ Clones: session scratchpad, shallow. Topics only; nothing copied into the plugin
 
 - dpearson2699/swift-ios-skills: PolyForm Perimeter 1.0.0, not an open-source licence; used to compare topic coverage only, no code or prose.
 - Apple App Review Guidelines, App Store Connect Help and Expo docs: read as facts and linked by URL; section numbers cited, no text quoted. The skill tells readers to fetch the current guidelines.
+
+## ECC merge and answer style sources (inspected 2026-12-27)
+
+ECC: local marketplace checkout, every item read as a scripted extract (name, description, headings, main rules), some further. i-have-adhd: skill page and licence read on the web; the revision is the default branch on that day. Nothing copied into the plugin.
+
+| Repo | Revision | License file | First line |
+|---|---|---|---|
+| affaan-m/ECC | `88e768f59660` | LICENSE | MIT License |
+| ayghri/i-have-adhd | `658a9d0ff51e` | LICENSE | MIT License |

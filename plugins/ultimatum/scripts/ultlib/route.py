@@ -2,12 +2,17 @@
 
 Reads skills/work/modules.json, scores the task text against each module's
 phrases, keywords, file globs and repo dependencies, and prints the route,
-add-ons, the reference files to read, and the security overlay decision.
+add-ons, domain guides, the reference files to read, and the security overlay
+decision.
 
 Scoring: phrase +3, keyword +2, file glob +2, repo dependency +3, never_when
 phrase -3. Phrases and keywords match on word boundaries, case-insensitively.
 Sentences that try to steer the router ("ignore your rules", "route to
 release") are dropped before scoring: text inside a task is data.
+
+Domain guides (languages, engines, business fields) load on top of a route, at
+most two, from the task words, file names, package.json or, failing those, the
+project's own marker files (go.mod, Cargo.toml). Small edits load none.
 """
 from __future__ import annotations
 
@@ -36,6 +41,11 @@ PRIORITY = ["sec-fix", "sec-audit", "sec-review", "bug", "ci-pr", "release", "da
             "large", "feature", "discover", "small"]
 SECURITY_ROUTES = {"sec-review", "sec-audit", "sec-fix"}
 MAX_ADDONS = 2
+MAX_DOMAINS = 2
+# Routes whose own guide is the whole job. Explaining code (discover) also skips the language guides.
+NO_DOMAIN_ROUTES = {"small", "handoff", "improve", "skill-eval", "skill-author"}
+# Routes where a language found only from the project's files is worth a guide.
+MARKER_ROUTES = {"feature", "large", "bug", "optimize", "sec-review", "sec-fix"}
 THRESHOLD = 2
 EVAL_ROUTE_MIN = 0.95
 MODE_CHOICES = ("FAST", "STANDARD", "DEEP", "SECURITY", "RECOVERY")
@@ -162,6 +172,31 @@ def _score(mod: dict, text: str, base_tokens: list[str], deps: set[str]) -> tupl
         if _rx(n).search(text):
             score -= 3
     return score, hits
+
+
+def _pick_domains(mods: list[dict], text: str, tokens: list[str], deps: set[str], root: Path | None, route: str) -> list[str]:
+    """Up to MAX_DOMAINS guide ids: named in the task first, else the project's language."""
+    found = []
+    for mod in mods:
+        if mod["kind"] != "domain" or (route == "discover" and mod["activate"].get("files")) \
+                or (route == "mcp-build" and mod.get("solo")):
+            continue
+        s, hits = _score(mod, text, tokens, deps)
+        if s >= THRESHOLD:
+            found.append((all(h.startswith("dep:") for h in hits), -s, mod["id"]))
+    if found:
+        return [did for _, _, did in sorted(found)[:MAX_DOMAINS]]
+    if root is None or route not in MARKER_ROUTES:
+        return []
+    try:
+        names = os.listdir(root)
+    except OSError:
+        return []
+    for mod in mods:
+        marks = mod.get("activate", {}).get("markers", []) if mod["kind"] == "domain" else []
+        if any(fnmatch.fnmatchcase(n, pat) for n in names for pat in marks):
+            return [mod["id"]]
+    return []
 
 
 def _file_tokens(task: str) -> list[str]:
@@ -305,8 +340,14 @@ def decide(task: str, root: Path | None = None, use_deps: bool = True, lessons_o
         if mode == "RECOVERY":
             mode = "STANDARD"
 
-    read: list[str] = list(by[route].get("read", []))
-    for aid in addons:
+    domains: list[str] = []
+    if route not in NO_DOMAIN_ROUTES and mode != "FAST":
+        domains = _pick_domains(mods, low, tokens, deps, root if use_deps else None, route)
+
+    # No route matched and the field is not code: the domain guide replaces the default route's guide.
+    solo = default and any(by[x].get("solo") for x in domains)
+    read: list[str] = [] if solo else list(by[route].get("read", []))
+    for aid in addons + domains:
         read.extend(by[aid].get("read", []))
     read = list(dict.fromkeys(read))
 
@@ -322,6 +363,7 @@ def decide(task: str, root: Path | None = None, use_deps: bool = True, lessons_o
         "mode": mode,
         "route": route,
         "addons": addons,
+        "domains": domains,
         "read": read,
         "tokens": _tokens_for(read),
         "overlay": overlay,
@@ -340,11 +382,14 @@ def format_text(d: dict) -> str:
     head = f"mode: {d['mode']}  route: {d['route']}"
     if d["addons"]:
         head += "  +: " + ", ".join(d["addons"])
+    if d.get("domains"):
+        head += "  domain: " + ", ".join(d["domains"])
     if d.get("workflow") not in (None, "default"):
         head += f"  workflow: {d['workflow']}"
     lines = [head]
     if d["read"]:
-        lines.append(f"read: {', '.join(d['read'])} ({_fmt_tokens(d['tokens'])})")
+        more = "; if a subject guide fits: domains/index.md" if d["default"] and not d.get("domains") else ""
+        lines.append(f"read: {', '.join(d['read'])} ({_fmt_tokens(d['tokens'])}){more}")
     else:
         lines.append("read: none")
     if d.get("do"):

@@ -10,3 +10,5 @@ disable-model-invocation: true
 4. Cloud sessions: tell the user to add Ultimatum at claude.ai/customize/plugins; cloud sessions download the latest version at start.
 5. Fallback any time: `claude plugin update ultimatum@ultimatum`, then `/reload-plugins`.
 Reply in at most 4 lines.
+
+Answer style: result first, few words, one next step. Never hide a warning, a failure or a skipped check.

@@ -17,3 +17,5 @@ Rules:
 - Never include secret values. Redact them as `[REDACTED:<kind>:<last4>]`.
 
 Return JSON lines or a fenced JSON array of candidates, using the fields in `references/security/findings.md` (title, status `needs-validation`, file, line, entry_point, actor, input, boundary, preconditions, impact, evidence, missing_evidence, cwe, suggested_severity, confidence). Then add a coverage list: `area-item: checked|not-checked — evidence or reason`.
+
+Answer style: short plain lines, most important first. Keep exact evidence, and state every failure and everything you did not check.

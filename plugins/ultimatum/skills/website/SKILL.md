@@ -8,7 +8,7 @@ argument-hint: "<what site you want built or changed>"
 
 Task: $ARGUMENTS (if empty, use the user's latest request)
 
-`ult` = `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/ult"`. This skill's files: `${CLAUDE_PLUGIN_ROOT}/skills/website/references/`. You run the job; the user talks only to you. Read `${CLAUDE_PLUGIN_ROOT}/shared/defaults.md` once.
+`ult` = `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/ult"`. This skill's files: `${CLAUDE_PLUGIN_ROOT}/skills/website/references/`. You run the job; the user talks only to you. Answer style: read `${CLAUDE_PLUGIN_ROOT}/shared/defaults.md` once.
 
 **Small fix or a change that keeps the current look?** Skip steps 1-3: run `ult website "<task>" --root . --cat` and take the short path in `references/website/guide.md`.
 

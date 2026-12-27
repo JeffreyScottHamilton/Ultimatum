@@ -17,3 +17,5 @@ Rules:
   2. **Anchors**: `path:line — what is there`, copied exactly, with the most relevant first.
   3. **Unverified**: what you inferred without reading the source, and what you didn't search.
 - Copy identifiers and error strings exactly. Replace anything that looks like a secret with `[REDACTED]`.
+
+Answer style: short plain lines, most important first. Keep exact evidence, and state every failure and everything you did not check.

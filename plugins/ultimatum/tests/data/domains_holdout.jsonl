@@ -1,0 +1,32 @@
+{"task": "our django admin times out when exporting, look into the bug", "domains": ["python"]}
+{"task": "tsconfig paths break after moving the shared package", "domains": ["typescript-node"]}
+{"task": "nuxt page flashes wrong content on first load, fix it", "domains": ["vue-angular"]}
+{"task": "xcode build fails since we added the widget target", "domains": ["swift-apple"]}
+{"task": "clippy warnings all over the workspace, clean them up", "domains": ["rust"]}
+{"task": "write xunit tests for the tax calculator", "domains": ["dotnet"]}
+{"task": "maven build cannot find the new artifact", "domains": ["jvm"]}
+{"task": "livewire table forgets its filters, fix it", "domains": ["php-laravel"]}
+{"task": "mysql deadlocks every night during the import, fix it", "domains": ["databases"]}
+{"task": "put the api behind docker compose for local work", "domains": ["containers-cloud"]}
+{"task": "set up wireguard so I can reach home while travelling", "domains": ["networking"]}
+{"task": "partners say our webhooks arrive twice, make it safe", "domains": ["backend-design"]}
+{"task": "predict which customers will cancel next month", "domains": ["ml"]}
+{"task": "our assistant keeps quoting the wrong policy document", "domains": ["llm-apps"]}
+{"task": "write a solidity vault with a withdrawal limit", "domains": ["web3"]}
+{"task": "nurses need to record allergies before giving medicine", "domains": ["healthcare"]}
+{"task": "what do people charge for lawn care in Denver, find out", "domains": ["research"]}
+{"task": "our supplier keeps delivering late, how much extra should we keep on the shelf", "domains": ["supply-chain"]}
+{"task": "write back to the three clients waiting in my email", "domains": ["business-ops"]}
+{"task": "cut this recording into a two minute tutorial", "domains": ["media"]}
+{"task": "add Japanese to the app", "domains": ["i18n"]}
+{"task": "clean the secrets out so we can open source our cli", "domains": ["open-source-release"]}
+{"task": "draft next month's newsletter", "domains": ["writing-brand"]}
+{"task": "I can't choose between two pricing models, help me decide", "domains": ["planning"]}
+{"task": "remove unused code from the reports folder safely", "domains": ["legacy-code"]}
+{"task": "our regression tests never catch anything, why", "domains": ["test-upkeep"]}
+{"task": "add a filter by date to the orders page", "domains": []}
+{"task": "the total is wrong when the cart is empty, fix it", "domains": []}
+{"task": "rename the logo file and update the links", "domains": []}
+{"task": "add an out of stock badge to the product card", "domains": []}
+{"task": "be patient mode: slow the animation down a bit", "domains": []}
+{"task": "show a carrier logo next to the tracking number", "domains": []}

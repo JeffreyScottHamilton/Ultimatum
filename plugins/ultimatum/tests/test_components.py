@@ -29,6 +29,7 @@ UPSTREAM_PINS = {
     "anatomy": "1482e84", "emil-motion": "715c180", "design-review-qa": "7dace1f",
     "hallmark": "04977e1", "karpathy-guidelines": "2c60614", "marketingskills": "2bf95ed",
     "expo-skills": "8f2b6c0", "axiom": "ffafd3b", "swift-ios-skills": "8d90fd1",
+    "ecc": "88e768f", "i-have-adhd": "658a9d0",
 }
 SPDX_PERMISSIVE = {"MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC"}
 COMPONENT_KEYS = {"id", "name", "package", "stacks", "categories", "keywords", "licence", "restricted",

@@ -10,3 +10,5 @@ Follow `${CLAUDE_PLUGIN_ROOT}/skills/head-start/steps.md` exactly. Summary:
 - `off`: set it to `enabled: false`.
 - `status`: show the schedule, enabled state and next run.
 Never shift or jitter the minute.
+
+Answer style: result first, few words, one next step. Never hide a warning, a failure or a skipped check.

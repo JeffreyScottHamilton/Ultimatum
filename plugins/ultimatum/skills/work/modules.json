@@ -1892,6 +1892,1575 @@
         "upstream-engineering"
       ],
       "version": "1.0.0"
+    },
+    {
+      "id": "python",
+      "kind": "domain",
+      "summary": "Python, FastAPI, Django, Celery, installers.",
+      "activate": {
+        "keywords": [
+          "python",
+          "django",
+          "fastapi",
+          "celery",
+          "pytest",
+          "pydantic",
+          "sqlalchemy",
+          "flask",
+          "mypy",
+          "pyinstaller",
+          "drf"
+        ],
+        "phrases": [
+          "django rest"
+        ],
+        "files": [
+          "*.py",
+          "pyproject.toml",
+          "requirements*.txt"
+        ],
+        "deps": [],
+        "markers": [
+          "pyproject.toml",
+          "requirements.txt",
+          "setup.py",
+          "manage.py"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/python.md"
+      ],
+      "contract": "Apply the python guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "typescript-node",
+      "kind": "domain",
+      "summary": "TypeScript, Node, NestJS, Prisma, Bun, Vite, Next tooling.",
+      "activate": {
+        "keywords": [
+          "typescript",
+          "nestjs",
+          "prisma",
+          "vite",
+          "bun",
+          "tsconfig",
+          "turbopack",
+          "tsc"
+        ],
+        "phrases": [
+          "node.js",
+          "node server",
+          "node api",
+          "express server",
+          "express api",
+          "type error in"
+        ],
+        "files": [
+          "*.ts",
+          "tsconfig.json"
+        ],
+        "deps": [
+          "@nestjs/core",
+          "prisma",
+          "@prisma/client"
+        ]
+      },
+      "never_when": [
+        "vue",
+        "angular",
+        "react native",
+        "arkts"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/typescript-node.md"
+      ],
+      "contract": "Apply the typescript-node guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "vue-angular",
+      "kind": "domain",
+      "summary": "Vue, Nuxt and Angular.",
+      "activate": {
+        "keywords": [
+          "vue",
+          "nuxt",
+          "angular",
+          "pinia",
+          "vue3",
+          "rxjs",
+          "ngrx"
+        ],
+        "phrases": [
+          "vue component",
+          "angular component"
+        ],
+        "files": [
+          "*.vue",
+          "angular.json",
+          "nuxt.config.ts"
+        ],
+        "deps": [
+          "vue",
+          "nuxt",
+          "@angular/core"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/vue-angular.md"
+      ],
+      "contract": "Apply the vue-angular guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "react-native",
+      "kind": "domain",
+      "summary": "React Native and Expo apps.",
+      "activate": {
+        "keywords": [
+          "reanimated",
+          "flashlist",
+          "expo"
+        ],
+        "phrases": [
+          "react native",
+          "react-native",
+          "expo app",
+          "expo router"
+        ],
+        "files": [],
+        "deps": [
+          "react-native",
+          "expo"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/react-native.md"
+      ],
+      "contract": "Apply the react-native guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "swift-apple",
+      "kind": "domain",
+      "summary": "Swift, SwiftUI, concurrency, on-device models.",
+      "activate": {
+        "keywords": [
+          "swift",
+          "swiftui",
+          "xcode",
+          "swiftdata",
+          "mainactor",
+          "uikit",
+          "xctest"
+        ],
+        "phrases": [
+          "liquid glass",
+          "foundation models",
+          "app intents"
+        ],
+        "files": [
+          "*.swift",
+          "package.swift"
+        ],
+        "deps": [],
+        "markers": [
+          "Package.swift",
+          "*.xcodeproj",
+          "*.xcworkspace"
+        ]
+      },
+      "never_when": [
+        "swift reply",
+        "swift response",
+        "swift action"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/swift-apple.md"
+      ],
+      "contract": "Apply the swift-apple guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "kotlin-android",
+      "kind": "domain",
+      "summary": "Kotlin, Android, Compose, Ktor, Exposed.",
+      "activate": {
+        "keywords": [
+          "kotlin",
+          "android",
+          "ktor",
+          "coroutine",
+          "coroutines",
+          "viewmodel"
+        ],
+        "phrases": [
+          "jetpack compose",
+          "compose multiplatform",
+          "kotlin multiplatform",
+          "exposed dsl",
+          "stateflow"
+        ],
+        "files": [
+          "*.kt",
+          "*.kts"
+        ],
+        "deps": [],
+        "markers": [
+          "settings.gradle.kts"
+        ]
+      },
+      "never_when": [
+        "react native",
+        "flutter"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/kotlin-android.md"
+      ],
+      "contract": "Apply the kotlin-android guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "flutter-dart",
+      "kind": "domain",
+      "summary": "Flutter and Dart.",
+      "activate": {
+        "keywords": [
+          "flutter",
+          "dart",
+          "riverpod",
+          "pubspec"
+        ],
+        "phrases": [
+          "build_runner"
+        ],
+        "files": [
+          "*.dart",
+          "pubspec.yaml"
+        ],
+        "deps": [],
+        "markers": [
+          "pubspec.yaml"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/flutter-dart.md"
+      ],
+      "contract": "Apply the flutter-dart guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "harmonyos",
+      "kind": "domain",
+      "summary": "HarmonyOS, ArkTS and ArkUI.",
+      "activate": {
+        "keywords": [
+          "harmonyos",
+          "openharmony",
+          "arkts",
+          "arkui",
+          "hvigor",
+          "hvigorw"
+        ],
+        "phrases": [],
+        "files": [
+          "*.ets",
+          "module.json5",
+          "oh-package.json5"
+        ],
+        "deps": [],
+        "markers": [
+          "oh-package.json5"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/harmonyos.md"
+      ],
+      "contract": "Apply the harmonyos guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "go",
+      "kind": "domain",
+      "summary": "Go services, concurrency, tests and builds.",
+      "activate": {
+        "keywords": [
+          "golang",
+          "goroutine",
+          "goroutines",
+          "gofmt",
+          "errgroup",
+          "go.mod"
+        ],
+        "phrases": [
+          "in go",
+          "go service",
+          "go module",
+          "go modules",
+          "go test",
+          "go build",
+          "go vet",
+          "go code",
+          "go api",
+          "go package",
+          "go program",
+          "go server",
+          "go handler"
+        ],
+        "files": [
+          "*.go"
+        ],
+        "deps": [],
+        "markers": [
+          "go.mod"
+        ]
+      },
+      "never_when": [
+        "go live",
+        "go ahead"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/go.md"
+      ],
+      "contract": "Apply the go guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "rust",
+      "kind": "domain",
+      "summary": "Rust, Cargo, ownership, async, unsafe.",
+      "activate": {
+        "keywords": [
+          "rust",
+          "cargo",
+          "clippy",
+          "tokio",
+          "borrowck",
+          "serde"
+        ],
+        "phrases": [
+          "borrow checker",
+          "unsafe block"
+        ],
+        "files": [
+          "*.rs",
+          "cargo.toml"
+        ],
+        "deps": [],
+        "markers": [
+          "Cargo.toml"
+        ]
+      },
+      "never_when": [
+        "cargo ship",
+        "cargo insurance",
+        "rust color",
+        "rust colour",
+        "air cargo",
+        "cargo tracking",
+        "cargo bike"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/rust.md"
+      ],
+      "contract": "Apply the rust guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "cpp",
+      "kind": "domain",
+      "summary": "C and C++, CMake, GoogleTest, sanitizers.",
+      "activate": {
+        "keywords": [
+          "c++",
+          "cpp",
+          "cmake",
+          "clang",
+          "gtest",
+          "googletest",
+          "asan",
+          "ctest"
+        ],
+        "phrases": [
+          "undefined reference",
+          "segmentation fault",
+          "in c++"
+        ],
+        "files": [
+          "*.cpp",
+          "*.cc",
+          "*.cxx",
+          "*.hpp",
+          "*.h",
+          "*.c",
+          "cmakelists.txt"
+        ],
+        "deps": [],
+        "markers": [
+          "CMakeLists.txt"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/cpp.md"
+      ],
+      "contract": "Apply the cpp guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "dotnet",
+      "kind": "domain",
+      "summary": "C#, F#, ASP.NET Core and EF Core.",
+      "activate": {
+        "keywords": [
+          "c#",
+          "f#",
+          "csharp",
+          "fsharp",
+          ".net",
+          "dotnet",
+          "blazor",
+          "xunit"
+        ],
+        "phrases": [
+          "asp.net",
+          "entity framework",
+          "ef core"
+        ],
+        "files": [
+          "*.cs",
+          "*.fs",
+          "*.csproj",
+          "*.fsproj",
+          "*.sln"
+        ],
+        "deps": [],
+        "markers": [
+          "*.sln",
+          "*.csproj",
+          "*.fsproj"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/dotnet.md"
+      ],
+      "contract": "Apply the dotnet guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "jvm",
+      "kind": "domain",
+      "summary": "Java, Spring Boot, Quarkus, JPA, MyBatis.",
+      "activate": {
+        "keywords": [
+          "java",
+          "quarkus",
+          "hibernate",
+          "mybatis",
+          "jpa",
+          "maven",
+          "tinystruct",
+          "junit",
+          "panache"
+        ],
+        "phrases": [
+          "spring boot",
+          "spring security",
+          "springboot"
+        ],
+        "files": [
+          "*.java",
+          "pom.xml"
+        ],
+        "deps": [],
+        "markers": [
+          "pom.xml"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/jvm.md"
+      ],
+      "contract": "Apply the jvm guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "php-laravel",
+      "kind": "domain",
+      "summary": "PHP and Laravel.",
+      "activate": {
+        "keywords": [
+          "php",
+          "laravel",
+          "eloquent",
+          "phpunit",
+          "artisan",
+          "livewire",
+          "phpstan"
+        ],
+        "phrases": [],
+        "files": [
+          "*.php",
+          "composer.json"
+        ],
+        "deps": [],
+        "markers": [
+          "composer.json"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/php-laravel.md"
+      ],
+      "contract": "Apply the php-laravel guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "ruby-rails",
+      "kind": "domain",
+      "summary": "Ruby and Rails.",
+      "activate": {
+        "keywords": [
+          "ruby",
+          "rspec",
+          "sidekiq",
+          "rubocop",
+          "activerecord"
+        ],
+        "phrases": [
+          "ruby on rails",
+          "rails app",
+          "rails controller",
+          "rails model",
+          "rails migration",
+          "active record",
+          "in rails",
+          "rails 8",
+          "rails 7"
+        ],
+        "files": [
+          "*.rb",
+          "gemfile"
+        ],
+        "deps": [],
+        "markers": [
+          "Gemfile"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/ruby-rails.md"
+      ],
+      "contract": "Apply the ruby-rails guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "perl",
+      "kind": "domain",
+      "summary": "Modern Perl.",
+      "activate": {
+        "keywords": [
+          "perl",
+          "cpanm",
+          "perlcritic",
+          "dbi"
+        ],
+        "phrases": [],
+        "files": [
+          "*.pl",
+          "*.pm",
+          "*.t",
+          "cpanfile"
+        ],
+        "deps": [],
+        "markers": [
+          "cpanfile"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/perl.md"
+      ],
+      "contract": "Apply the perl guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "godot",
+      "kind": "domain",
+      "summary": "Godot 4 and GDScript games.",
+      "activate": {
+        "keywords": [
+          "godot",
+          "gdscript",
+          "gut",
+          "tscn"
+        ],
+        "phrases": [
+          "godot 4"
+        ],
+        "files": [
+          "*.gd",
+          "*.tscn",
+          "project.godot"
+        ],
+        "deps": [],
+        "markers": [
+          "project.godot"
+        ]
+      },
+      "never_when": [
+        "gut feeling",
+        "gut check"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/godot.md"
+      ],
+      "contract": "Apply the godot guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "databases",
+      "kind": "domain",
+      "summary": "Postgres, MySQL, Redis, ClickHouse, bulk loads.",
+      "activate": {
+        "keywords": [
+          "postgres",
+          "postgresql",
+          "mysql",
+          "mariadb",
+          "redis",
+          "clickhouse",
+          "mergetree"
+        ],
+        "phrases": [
+          "cache stampede",
+          "bulk load",
+          "load the rows faster"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/databases.md"
+      ],
+      "contract": "Apply the databases guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "containers-cloud",
+      "kind": "domain",
+      "summary": "Docker, Kubernetes, rollouts, dashboards, dev setups.",
+      "activate": {
+        "keywords": [
+          "docker",
+          "dockerfile",
+          "kubernetes",
+          "k8s",
+          "helm",
+          "kubectl",
+          "uncloud",
+          "flox",
+          "pm2",
+          "grafana",
+          "prometheus"
+        ],
+        "phrases": [
+          "docker compose",
+          "docker-compose",
+          "canary release",
+          "canary deploy",
+          "blue-green",
+          "monitoring dashboard"
+        ],
+        "files": [
+          "dockerfile",
+          "docker-compose.yml",
+          "compose.yaml"
+        ],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/containers-cloud.md"
+      ],
+      "contract": "Apply the containers-cloud guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "networking",
+      "kind": "domain",
+      "summary": "Routers, switches, VLANs, BGP, VPN, home lab.",
+      "activate": {
+        "keywords": [
+          "vlan",
+          "vlans",
+          "bgp",
+          "cisco",
+          "netmiko",
+          "wireguard",
+          "pihole",
+          "pi-hole",
+          "ospf",
+          "homelab",
+          "subnet"
+        ],
+        "phrases": [
+          "home network",
+          "guest wifi",
+          "guest wi-fi",
+          "home router",
+          "smart devices",
+          "home lab",
+          "router config",
+          "switch config",
+          "interface errors",
+          "ios-xe"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [
+        "react router",
+        "app router",
+        "vue router"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/networking.md"
+      ],
+      "solo": true,
+      "contract": "Apply the networking guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "backend-design",
+      "kind": "domain",
+      "summary": "API shape, contracts, errors, caching, email, latency.",
+      "activate": {
+        "keywords": [
+          "idempotency",
+          "openapi",
+          "webhook",
+          "webhooks",
+          "hexagonal",
+          "mailtrap"
+        ],
+        "phrases": [
+          "api design",
+          "rest api",
+          "rest contract",
+          "contract between",
+          "design an api",
+          "design the api",
+          "contract first",
+          "api contract",
+          "ports and adapters",
+          "circuit breaker",
+          "retry with backoff",
+          "swallowed errors",
+          "silent failure",
+          "tail latency",
+          "p99",
+          "recommendation feed",
+          "new connector",
+          "transactional email"
+        ],
+        "files": [],
+        "deps": [],
+        "weak": [
+          "endpoint",
+          "latency"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/backend-design.md"
+      ],
+      "contract": "Apply the backend-design guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "ml",
+      "kind": "domain",
+      "summary": "Model training, evaluation, serving, PyTorch.",
+      "activate": {
+        "keywords": [
+          "pytorch",
+          "cuda",
+          "mlops",
+          "tensor",
+          "autograd",
+          "sklearn",
+          "scikit-learn",
+          "dataloader",
+          "xgboost"
+        ],
+        "phrases": [
+          "machine learning",
+          "ml model",
+          "the classifier",
+          "prediction model",
+          "model accuracy",
+          "our model scores",
+          "train the model",
+          "train a model",
+          "training pipeline",
+          "training loop",
+          "feature store",
+          "model drift",
+          "model serving",
+          "data leakage"
+        ],
+        "files": [
+          "*.ipynb"
+        ],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/ml.md"
+      ],
+      "contract": "Apply the ml guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "llm-apps",
+      "kind": "domain",
+      "summary": "Agents, retrieval, prompts, evals, cost, approvals.",
+      "activate": {
+        "keywords": [
+          "llm",
+          "rag",
+          "langchain",
+          "langgraph",
+          "embeddings",
+          "agentic"
+        ],
+        "phrases": [
+          "prompt caching",
+          "prompt injection",
+          "vector store",
+          "ai agent",
+          "agent loop",
+          "tool calling",
+          "retrieval quality",
+          "llm cost",
+          "token cost",
+          "autonomous loop",
+          "approval queue",
+          "chatbot",
+          "support bot",
+          "system prompt",
+          "the bot invents",
+          "ai assistant"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [
+        "self-improvement"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/llm-apps.md"
+      ],
+      "contract": "Apply the llm-apps guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "web3",
+      "kind": "domain",
+      "summary": "Smart contracts, tokens, signing software (defensive).",
+      "activate": {
+        "keywords": [
+          "solidity",
+          "erc20",
+          "erc-20",
+          "evm",
+          "defi",
+          "amm",
+          "keccak",
+          "keccak256",
+          "foundry",
+          "viem",
+          "ethers"
+        ],
+        "phrases": [
+          "smart contract",
+          "smart contracts",
+          "staking contract",
+          "reentrancy",
+          "token contract",
+          "token decimals"
+        ],
+        "files": [
+          "*.sol"
+        ],
+        "deps": [
+          "ethers",
+          "viem"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/web3.md"
+      ],
+      "contract": "Apply the web3 guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "healthcare",
+      "kind": "domain",
+      "summary": "Patient data, clinical rules, HIPAA.",
+      "activate": {
+        "keywords": [
+          "hipaa",
+          "phi",
+          "ehr",
+          "emr",
+          "cdss",
+          "fhir",
+          "hl7",
+          "news2"
+        ],
+        "phrases": [
+          "patient data",
+          "patient records",
+          "clinic visits",
+          "signed notes",
+          "patients",
+          "prescription form",
+          "drug interaction",
+          "drug interactions",
+          "medical records",
+          "dose validation",
+          "clinical decision",
+          "clinical notes"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/healthcare.md"
+      ],
+      "contract": "Apply the healthcare guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "research",
+      "kind": "domain",
+      "summary": "Market, literature, benchmarks, numbers that disagree.",
+      "activate": {
+        "keywords": [
+          "pubmed",
+          "openalex",
+          "uspto",
+          "osint",
+          "gget"
+        ],
+        "phrases": [
+          "market research",
+          "size the market",
+          "market for",
+          "who are our competitors",
+          "find studies",
+          "find papers",
+          "competitor analysis",
+          "competitive analysis",
+          "literature review",
+          "research report",
+          "deep research",
+          "market size",
+          "patent search",
+          "prediction market",
+          "numbers disagree",
+          "totals do not match",
+          "totals don't match",
+          "reconcile the",
+          "compare competitors",
+          "systematic review"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/research.md"
+      ],
+      "solo": true,
+      "contract": "Apply the research guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "supply-chain",
+      "kind": "domain",
+      "summary": "Freight, customs, stock, production, returns, quality, energy.",
+      "activate": {
+        "keywords": [
+          "freight",
+          "customs",
+          "carrier",
+          "carriers",
+          "tariff",
+          "tariffs",
+          "incoterms",
+          "capa",
+          "ncr",
+          "mrp",
+          "3pl"
+        ],
+        "phrases": [
+          "safety stock",
+          "truckload",
+          "crushed boxes",
+          "damaged shipment",
+          "damaged in transit",
+          "late shipment",
+          "lost shipment",
+          "how much stock",
+          "import duty",
+          "demand forecast",
+          "demand planning",
+          "lead time",
+          "production schedule",
+          "freight claim",
+          "hs code",
+          "reverse logistics",
+          "returns process",
+          "root cause of the defect",
+          "control chart",
+          "power purchase agreement",
+          "energy procurement",
+          "demand charges",
+          "non-conformance",
+          "inventory planning",
+          "reorder point"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [
+        "mobile carrier",
+        "carrier bag"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/supply-chain.md"
+      ],
+      "solo": true,
+      "contract": "Apply the supply-chain guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "business-ops",
+      "kind": "domain",
+      "summary": "Billing support, inbox, investors, contracts, trackers.",
+      "activate": {
+        "keywords": [
+          "jira",
+          "investor",
+          "investors"
+        ],
+        "phrases": [
+          "triage my inbox",
+          "charged twice",
+          "double charged",
+          "customer refund",
+          "my inbox",
+          "customer email",
+          "reply to the customer",
+          "triage my email",
+          "reply to this email",
+          "draft an email",
+          "refund request",
+          "duplicate subscription",
+          "customer billing",
+          "pitch deck",
+          "cold email",
+          "investor update",
+          "service agreement",
+          "master agreement",
+          "signature fields",
+          "visa documents",
+          "knowledge base",
+          "google sheet",
+          "google doc",
+          "warm intro",
+          "lead list"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/business-ops.md"
+      ],
+      "solo": true,
+      "contract": "Apply the business-ops guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "media",
+      "kind": "domain",
+      "summary": "Screen demos, Manim, Remotion, edits, Blender.",
+      "activate": {
+        "keywords": [
+          "manim",
+          "remotion",
+          "blender",
+          "fcpxml",
+          "edl"
+        ],
+        "phrases": [
+          "screen recording",
+          "walkthrough video",
+          "tutorial video",
+          "demo video",
+          "record a demo",
+          "product demo video",
+          "explainer animation",
+          "style pack"
+        ],
+        "files": [
+          "*.blend"
+        ],
+        "deps": [
+          "remotion"
+        ]
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/media.md"
+      ],
+      "solo": true,
+      "contract": "Apply the media guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "i18n",
+      "kind": "domain",
+      "summary": "Translations and Bengali, Yoruba or other scripts.",
+      "activate": {
+        "keywords": [
+          "i18n",
+          "l10n",
+          "bengali",
+          "bangla",
+          "yoruba",
+          "localization",
+          "localisation",
+          "translations"
+        ],
+        "phrases": [
+          "locale files",
+          "translate the app",
+          "translate our app",
+          "translate the site",
+          "into french",
+          "into spanish",
+          "into german",
+          "translation keys",
+          "unicode normalization",
+          "right-to-left",
+          "grapheme"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/i18n.md"
+      ],
+      "contract": "Apply the i18n guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "open-source-release",
+      "kind": "domain",
+      "summary": "Make a private project public safely.",
+      "activate": {
+        "keywords": [
+          "open-source",
+          "opensource"
+        ],
+        "phrases": [
+          "open source this",
+          "publish this internal tool",
+          "on github for everyone",
+          "make it public on github",
+          "open source my",
+          "open source our",
+          "open sourcing",
+          "make this repo public",
+          "make the repo public",
+          "release as open source"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [
+        "find an open source",
+        "open source library",
+        "open source alternative"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/open-source-release.md"
+      ],
+      "contract": "Apply the open-source-release guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "writing-brand",
+      "kind": "domain",
+      "summary": "Articles, newsletters, campaigns, brand voice.",
+      "activate": {
+        "keywords": [
+          "newsletter"
+        ],
+        "phrases": [
+          "brand voice",
+          "blog post",
+          "write an article",
+          "draft an article",
+          "write an essay",
+          "article about",
+          "brand discovery",
+          "marketing campaign",
+          "campaign plan",
+          "growth log",
+          "tone of voice",
+          "repurpose this"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [
+        "article component",
+        "article page",
+        "article table"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/writing-brand.md"
+      ],
+      "solo": true,
+      "contract": "Apply the writing-brand guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "desktop",
+      "kind": "domain",
+      "summary": "Windows desktop tests, terminals, old programs.",
+      "activate": {
+        "keywords": [
+          "pywinauto",
+          "winforms",
+          "wpf",
+          "flaui"
+        ],
+        "phrases": [
+          "windows desktop app",
+          "desktop app test",
+          "ui automation",
+          "legacy executable",
+          "open a terminal"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/desktop.md"
+      ],
+      "contract": "Apply the desktop guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "planning",
+      "kind": "domain",
+      "summary": "What to build, hard choices, decision records, specs.",
+      "activate": {
+        "keywords": [
+          "adr",
+          "adrs"
+        ],
+        "phrases": [
+          "architecture decision record",
+          "decision record",
+          "should we build",
+          "worth building",
+          "trade-offs between",
+          "product requirements",
+          "acceptance criteria",
+          "help me decide",
+          "vague idea",
+          "capability plan"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/planning.md"
+      ],
+      "solo": true,
+      "contract": "Apply the planning guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "legacy-code",
+      "kind": "domain",
+      "summary": "Inherited code, blast radius, dead code, docs.",
+      "activate": {
+        "keywords": [
+          "legacy",
+          "brownfield"
+        ],
+        "phrases": [
+          "inherited codebase",
+          "year old module",
+          "year old code",
+          "year old codebase",
+          "nobody understands this",
+          "old codebase",
+          "what will this change break",
+          "blast radius",
+          "impact analysis",
+          "dead code",
+          "unused code",
+          "match the existing style",
+          "docs are out of date",
+          "outdated docs",
+          "extract the spec",
+          "characterization tests",
+          "retrospective"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/legacy-code.md"
+      ],
+      "contract": "Apply the legacy-code guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "test-upkeep",
+      "kind": "domain",
+      "summary": "Flaky or weak tests, returning bugs, click paths.",
+      "activate": {
+        "keywords": [
+          "flaky",
+          "flake",
+          "flakes"
+        ],
+        "phrases": [
+          "test coverage",
+          "weak tests",
+          "regression test",
+          "regression tests",
+          "button does nothing",
+          "end-to-end tests",
+          "e2e tests",
+          "keeps coming back",
+          "mutation testing",
+          "test gaps"
+        ],
+        "files": [],
+        "deps": []
+      },
+      "never_when": [],
+      "requires": [],
+      "conflicts": [],
+      "read": [
+        "domains/test-upkeep.md"
+      ],
+      "contract": "Apply the test-upkeep guide on top of the route.",
+      "attribution": [
+        "affaan-m/ECC"
+      ],
+      "version": "1.0.0"
     }
   ]
 }

@@ -23,3 +23,5 @@ Rules:
   - **Acceptance**: the command, its exit code, and the key output line.
   - **Assumptions**.
   - **Needs from manager**.
+
+Answer style: short plain lines, most important first. Keep exact evidence, and state every failure and everything you did not check.

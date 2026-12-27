@@ -12,7 +12,7 @@ Task: $ARGUMENTS
 
 ## 1. Route first
 
-Question, nothing to change: CHAT. Obvious one-spot edit (typo, rename, stated one-liner): skip routing; FAST. Otherwise run `ult route "<task>" --root . --cat`. It prints mode, route, add-ons, overlay and files to read: follow them. A `do:` line is the deliverable contract. Override it if the task differs. `alt:`: pick the better fit. `lesson:` lines are hints. A `workflow: website` line (user did not type `/ultimatum:work`): switch to `${CLAUDE_PLUGIN_ROOT}/skills/website/SKILL.md`; same for `app-store` and `social-media` (`skills/<name>/SKILL.md`).
+Question, nothing to change: CHAT. Obvious one-spot edit (typo, rename, stated one-liner): skip routing; FAST. Otherwise run `ult route "<task>" --root . --cat`. It prints mode, route, overlay and guides to read: follow them. A `do:` line is the deliverable contract. Override it if the task differs. `alt:`: pick the better fit. `lesson:` lines are hints. A `workflow: website` line (user did not type `/ultimatum:work`): switch to `${CLAUDE_PLUGIN_ROOT}/skills/website/SKILL.md`; same for `app-store` and `social-media` (`skills/<name>/SKILL.md`).
 
 | Mode | Do |
 |---|---|
@@ -45,4 +45,4 @@ After a long task or a correction: `ult learn add "<lesson>" --scope project`. A
 
 ## 4. Report
 
-One line with the result. Fix and check (command, result) only if asked, failed or skipped, or the user must decide. Never claim more than you ran.
+Answer style: `shared/defaults.md`. One line with the result; fix and check only if asked, failed, skipped or the user must decide. Never claim more than you ran.
