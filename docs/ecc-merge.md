@@ -1,6 +1,6 @@
 # ECC merge
 
-What happened to every part of [affaan-m/ECC](https://github.com/affaan-m/ECC) (MIT, commit `88e768f5966094ce7ee163d205ce61c0a566ae31`) when its useful content was merged into Ultimatum 0.5.8.
+What happened to every part of [affaan-m/ECC](https://github.com/affaan-m/ECC) (MIT, commit `88e768f5966094ce7ee163d205ce61c0a566ae31`) when its useful content was merged into Ultimatum 0.5.9.
 
 **Result:** 663 items: 382 merged, 129 already covered, 73 left out, 79 waiting for your decision.
 

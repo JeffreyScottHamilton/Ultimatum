@@ -63,7 +63,10 @@ def seg_box_dist(p, q, b, steps=64):
     return best
 
 
-def project(pt, az=math.radians(45), el=math.radians(30)):
+_AZ, _EL = math.radians(45), math.radians(30)
+
+
+def project(pt, az=_AZ, el=_EL):
     x, y, z = pt
     u = (x - y) * math.cos(az)
     d = (x + y) * math.sin(az)

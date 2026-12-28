@@ -2,7 +2,7 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
-## [0.5.8] - 2026-12-27
+## [0.5.9] - 2026-12-27
 
 ECC merged in, and short answers everywhere
 
@@ -15,6 +15,12 @@ ECC merged in, and short answers everywhere
 - Fix: on Windows, `ult` commands that print guides (such as `ult route --cat`) stopped with an encoding error, so the guides never loaded. Output is now always UTF-8.
 - Fix: on Windows, running the tests changed the real `~/.claude/settings.json` (it turned auto-update on). They now use a temporary home folder there too.
 - Skill and agent descriptions that contain a colon are now quoted, so strict YAML readers accept them.
+
+## [0.5.8] - 2026-12-02
+
+Lint clean
+
+- The CI lint job (Ruff, real-bug rules) passes again. Its 14 findings are fixed: unused imports and variables, a duplicate set entry, unused loop names, exception chaining in `webmedia.py`, and constant argument defaults in `figure_audit.py`. Behaviour is unchanged.
 
 ## [0.5.7] - 2026-12-02
 

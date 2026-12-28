@@ -947,7 +947,7 @@ class Unit:
                     if "path(" in low or ("polygon(" in low and low.count(",") >= 7):
                         f.add(path, line, "organic-shape", f"{sel} {prop}")
                 if prop in ("box-shadow", "text-shadow"):
-                    for x, y, blur, spread, col in shadows(low):
+                    for x, y, blur, _spread, col in shadows(low):
                         hs = hue_sat(col) if col else None
                         if blur >= 40 and hs and hs[1] >= 0.3:
                             f.add(path, line, "glow", sel)
@@ -1203,7 +1203,7 @@ class Unit:
                     libs.add(lib)
         headings, imgs, ctas, h1 = [], [], [], None
         hero = next((n for n in nodes if HERO_CLASS.search(n.cls) or n.a.get("id") == "hero"), None)
-        tw_radii, empties = [], []
+        empties = []
         page_words = root.text().lower()
         has_pause = bool(re.search(r"\bpause\b", page_words)) or any(
             "pause" in (n.a.get("aria-label", "") + n.cls).lower() for n in nodes)
@@ -1541,7 +1541,6 @@ class Unit:
     def check_copy(self, root, comp):
         f, path = self.f, self.path
         dashes, dash_line = 0, None
-        stack = [(root, False)]
         texts = []
 
         def collect(node, inside):

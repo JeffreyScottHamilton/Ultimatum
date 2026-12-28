@@ -46,7 +46,7 @@ HOSTS = {
     "react-performance": {"react.dev", "nextjs.org"},
     "charts": {"developer.mozilla.org", "www.w3.org", "web.dev", "d3js.org", "www.chartjs.org", "recharts.org",
                "echarts.apache.org", "observablehq.com", "airbnb.io", "leafletjs.com", "maplibre.org",
-               "tradingview.github.io", "github.com", "nivo.rocks", "www.w3.org"},
+               "tradingview.github.io", "github.com", "nivo.rocks"},
 }
 TABLES = {
     "app-interface": APP_COLS,
