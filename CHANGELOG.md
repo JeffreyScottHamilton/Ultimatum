@@ -2,6 +2,12 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.8] - 2026-12-02
+
+Lint clean
+
+- The CI lint job (Ruff, real-bug rules) passes again. Its 14 findings are fixed: unused imports and variables, a duplicate set entry, unused loop names, exception chaining in `webmedia.py`, and constant argument defaults in `figure_audit.py`. Behaviour is unchanged.
+
 ## [0.5.7] - 2026-12-02
 
 Head Start: begin the usage window early
