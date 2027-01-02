@@ -13,3 +13,5 @@ Never use the public Ultimatum repository or any public repo: before pushing, ch
 - **pull:** clone or update into `.ultimatum/sync-repo`, then `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/ult" sync import --from .ultimatum/sync-repo`.
 
 Nothing is synced automatically. Reply in at most 3 lines.
+
+Answer style: result first, few words, one next step. Never hide a warning, a failure or a skipped check.

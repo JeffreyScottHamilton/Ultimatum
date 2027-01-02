@@ -1,0 +1,82 @@
+{"task": "Add a pagination helper to the FastAPI items router", "domains": ["python"]}
+{"task": "The Django order list page makes 300 queries, fix the N+1", "domains": ["python"]}
+{"task": "Our Celery task sends the welcome mail twice after a retry", "domains": ["python"]}
+{"task": "Add a NestJS guard that checks the tenant on every request", "domains": ["typescript-node"]}
+{"task": "Prisma keeps opening new connections in dev, fix it", "domains": ["typescript-node"]}
+{"task": "Convert the Vue cart component to script setup", "domains": ["vue-angular"]}
+{"task": "Replace the RxJS subject in our Angular profile page with signals", "domains": ["vue-angular"]}
+{"task": "The React Native feed drops frames while scrolling, make it faster", "domains": ["react-native"]}
+{"task": "Add offline drafts to our Expo app", "domains": ["react-native"]}
+{"task": "Add a SwiftUI settings screen with a language picker", "domains": ["swift-apple"]}
+{"task": "Resolve the MainActor data race warning in PlayerStore.swift", "domains": ["swift-apple"]}
+{"task": "Add pull to refresh to the Jetpack Compose inbox", "domains": ["kotlin-android"]}
+{"task": "Our Ktor route returns 500 when the body is empty, fix it", "domains": ["kotlin-android"]}
+{"task": "Add a Riverpod provider for the profile in our Flutter app", "domains": ["flutter-dart"]}
+{"task": "build_runner fails after the update, get the build passing", "domains": ["flutter-dart"]}
+{"task": "Build a goods list page in ArkTS with lazy loading", "domains": ["harmonyos"]}
+{"task": "Migrate the HarmonyOS login page to Navigation", "domains": ["harmonyos"]}
+{"task": "Add graceful shutdown to our Go service", "domains": ["go"]}
+{"task": "The worker crashes with a goroutine leak under load, fix the bug", "domains": ["go"]}
+{"task": "The build is failing with borrow checker errors after the parser change", "domains": ["rust"]}
+{"task": "Add a tokio task queue with a bounded channel", "domains": ["rust"]}
+{"task": "CMake fails with undefined reference to parse_frame, fix it", "domains": ["cpp"]}
+{"task": "Add a ring buffer class in C++ with tests", "domains": ["cpp"]}
+{"task": "Add a C# endpoint that exports invoices with EF Core", "domains": ["dotnet"]}
+{"task": "Model the order states in F# with a discriminated union", "domains": ["dotnet"]}
+{"task": "Add a Spring Boot endpoint for refunds with validation", "domains": ["jvm"]}
+{"task": "Our Quarkus app blocks the event loop on upload, fix it", "domains": ["jvm"]}
+{"task": "Add a Laravel form request for team invites", "domains": ["php-laravel"]}
+{"task": "The artisan queue worker fails on large imports, fix it", "domains": ["php-laravel"]}
+{"task": "Add a Rails controller for team invites with Turbo", "domains": ["ruby-rails"]}
+{"task": "Sidekiq job runs twice after deploy, fix it", "domains": ["ruby-rails"]}
+{"task": "Port the log parser to modern Perl with tests", "domains": ["perl"]}
+{"task": "Add a dash ability to the Godot player scene", "domains": ["godot"]}
+{"task": "enemy.gd crashes after queue_free, fix it", "domains": ["godot"]}
+{"task": "Our Redis cache has a stampede every hour, fix it", "domains": ["databases"]}
+{"task": "Choose the ORDER BY for a ClickHouse events table", "domains": ["databases"]}
+{"task": "Shrink our Docker image and run it as non-root", "domains": ["containers-cloud"]}
+{"task": "Write a canary release plan for the api on Kubernetes", "domains": ["containers-cloud"]}
+{"task": "Review this Cisco config before tonight's change window", "domains": ["networking"]}
+{"task": "Split my home network into VLANs for smart devices", "domains": ["networking"]}
+{"task": "Design the API for bookings with idempotency keys", "domains": ["backend-design"]}
+{"task": "Hunt for swallowed errors in the payment client", "domains": ["backend-design"]}
+{"task": "The training loop runs out of CUDA memory, fix it", "domains": ["ml"]}
+{"task": "Check our churn model pipeline for data leakage", "domains": ["ml"]}
+{"task": "Improve retrieval quality in our RAG support bot", "domains": ["llm-apps"]}
+{"task": "Add prompt caching to the assistant to cut the LLM cost", "domains": ["llm-apps"]}
+{"task": "Review the smart contract vault for rounding errors", "domains": ["web3"]}
+{"task": "Show ERC-20 balances with the right token decimals", "domains": ["web3"]}
+{"task": "Add drug interaction alerts to the prescription form", "domains": ["healthcare"]}
+{"task": "Make sure patient data never reaches the logs", "domains": ["healthcare"]}
+{"task": "Do market research on invoicing tools for plumbers", "domains": ["research"]}
+{"task": "Stripe and QuickBooks totals do not match, find out why", "domains": ["research"]}
+{"task": "Set the safety stock for our top 50 items", "domains": ["supply-chain"]}
+{"task": "Draft a freight claim for the damaged pallets", "domains": ["supply-chain"]}
+{"task": "Triage my inbox and draft the replies", "domains": ["business-ops"]}
+{"task": "Tidy the numbers in our pitch deck", "domains": ["business-ops"]}
+{"task": "Record a demo of the signup flow with captions", "domains": ["media"]}
+{"task": "Make a Manim scene that explains hashing", "domains": ["media"]}
+{"task": "Sync the German locale files with English", "domains": ["i18n"]}
+{"task": "Fix the Bengali search so both spellings match", "domains": ["i18n"]}
+{"task": "Get this ready to open source this repo without secrets", "domains": ["open-source-release"]}
+{"task": "Write a newsletter about our spring update", "domains": ["writing-brand"]}
+{"task": "Define our brand voice from these ten posts", "domains": ["writing-brand"]}
+{"task": "Add pywinauto tests for the WPF settings window", "domains": ["desktop"]}
+{"task": "Write an architecture decision record for choosing queues", "domains": ["planning"]}
+{"task": "Should we build a mobile version at all? Help me decide", "domains": ["planning"]}
+{"task": "What will this change break in the shared pricing module?", "domains": ["legacy-code"]}
+{"task": "Find dead code in the exports package and remove it", "domains": ["legacy-code"]}
+{"task": "The export button does nothing after a filter, trace it", "domains": ["test-upkeep"]}
+{"task": "We have test gaps around refunds, list and fill them", "domains": ["test-upkeep"]}
+{"task": "Fix the typo in the README heading", "domains": []}
+{"task": "Rename foo to bar in utils.py and add a comment", "domains": []}
+{"task": "Go ahead and add a dark mode toggle", "domains": []}
+{"task": "Add a settings page with a save button", "domains": []}
+{"task": "Explain how the retry middleware in http_client.py works", "domains": []}
+{"task": "Improve my code review skill so it triggers on Rust files", "domains": []}
+{"task": "Resume the work from yesterday", "domains": []}
+{"task": "The checkout total is wrong when a coupon is used, fix it", "domains": []}
+{"task": "Write release notes and check we are ready to ship", "domains": []}
+{"task": "Make the ultimatum router pick python tasks better", "domains": []}
+{"task": "Set the gut check question on the quiz page", "domains": []}
+{"task": "Ship the cargo tracking label change", "domains": []}

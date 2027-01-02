@@ -2,6 +2,20 @@
 
 All notable changes to Ultimatum are listed here. Versions follow [Semantic Versioning](https://semver.org/); the version in `plugins/ultimatum/.claude-plugin/plugin.json` is the source of truth and must be bumped for installs to update.
 
+## [0.5.9] - 2026-12-27
+
+ECC merged in, and short answers everywhere
+
+- 36 new guides on demand (`skills/work/references/domains/`): languages and frameworks, databases, containers, networks, API design, machine learning, AI apps, smart contracts, health software, research, supply chain, business operations, media, translations, open-source release, writing, desktop apps, planning, legacy code and test upkeep. Ideas from ECC (MIT), in our own words.
+- `ult route` adds at most two of them to the normal route, from the task's words, file names or the project's own files. Small edits load none. For a task that is not code, such as setting safety stock, the guide replaces the feature-planning guide.
+- Short, ADHD-friendly answers are now the rule in every skill and agent: result first, at most 5 short points, one next step. Failed or skipped checks, risks and anything that cannot be undone are never cut. The App Store and social media workflows now read the shared defaults too.
+- `docs/ecc-merge.md` says what happened to all 663 ECC skills, agents, commands, rules and hooks. `tests/check_ecc_merge.py` checks the count.
+- Not added, for the user to decide: hooks that block or nag, paid or outside services, posting tools and always-on agents.
+- `ult route --json` has a new `domains` list. No new hooks, commands, network calls or dependencies.
+- Fix: on Windows, `ult` commands that print guides (such as `ult route --cat`) stopped with an encoding error, so the guides never loaded. Output is now always UTF-8.
+- Fix: on Windows, running the tests changed the real `~/.claude/settings.json` (it turned auto-update on). They now use a temporary home folder there too.
+- Skill and agent descriptions that contain a colon are now quoted, so strict YAML readers accept them.
+
 ## [0.5.8] - 2026-12-02
 
 Lint clean

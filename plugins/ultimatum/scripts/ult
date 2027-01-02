@@ -55,6 +55,13 @@ for optional in ("scan", "findings", "route", "components", "learn", "budget", "
         pass
 
 
+def _utf8_output() -> None:
+    """Guides hold arrows and other signs that a Windows console code page cannot print."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="ult", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -70,4 +77,5 @@ def main(argv=None) -> int:
 
 
 if __name__ == "__main__":
+    _utf8_output()
     sys.exit(main())

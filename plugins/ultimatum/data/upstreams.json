@@ -432,6 +432,32 @@
       ],
       "reviewed": "2026-11-27",
       "note": "Topic list of the app-store-review skill compared against ours; no code or prose used (non-open licence)"
+    },
+    {
+      "id": "ecc",
+      "kind": "skill-source",
+      "repo": "https://github.com/affaan-m/ECC",
+      "pin": "88e768f",
+      "licence": "MIT",
+      "decision": "adapt",
+      "modules": [
+        "domain guides"
+      ],
+      "reviewed": "2026-12-27",
+      "note": "Topics rebuilt in own words as 36 on-demand domain guides; hooks, paid services and posting tools left for the user to decide (docs/ecc-merge.md)"
+    },
+    {
+      "id": "i-have-adhd",
+      "kind": "skill-source",
+      "repo": "https://github.com/ayghri/i-have-adhd",
+      "pin": "658a9d0",
+      "licence": "MIT",
+      "decision": "adapt",
+      "modules": [
+        "shared defaults"
+      ],
+      "reviewed": "2026-12-27",
+      "note": "Ideas for the short-answer rules in shared/defaults.md, own wording"
     }
   ]
 }

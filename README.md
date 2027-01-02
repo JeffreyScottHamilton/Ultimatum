@@ -56,6 +56,10 @@ You never have to pick a command. Each message is sorted locally, with no model 
 - **A website** ("Build a site for my cafe", or a fix in a website project) goes to `/ultimatum:website`.
 - **Code** goes to `/ultimatum:work`, at the smallest level that fits.
 
+Coding and business tasks also get a short subject guide when one fits (at most two of 36, from Django and Kubernetes to freight and patient data). You can just ask; there is nothing to pick.
+
+Answers are short by default: the result first, a short list only if it helps, then one next step. Failed checks, risks and decisions are always shown.
+
 A typed command always wins. Start a message with `fast:` or `deep:` to set the level yourself.
 
 | Level | When | What happens |

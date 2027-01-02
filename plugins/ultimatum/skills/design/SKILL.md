@@ -15,4 +15,4 @@ For the Designer, used only when the brief needs a new look. Refs: `${CLAUDE_PLU
 4. **Write it as tokens** (CSS variables or the Tailwind theme) in the brief's Design section, so the Builder can use them directly.
 5. **Check once it renders:** the craft floor (`ui.md` §4) and one bounded critique pass (`ui.md` §9). Use `design/design.md`, `design/motion.md` or `design/components.md` only when a choice needs them.
 
-Hand back at most 10 lines: the direction in one sentence, the tokens added, and anything left open.
+Answer style: at most 10 short lines: the direction, the tokens added, and what is open or failed.

@@ -20,7 +20,7 @@ MODULES = PLUGIN / "skills" / "work" / "modules.json"
 DEV = PLUGIN / "tests" / "data" / "routing_dev.jsonl"
 NEW_REFS = {"design/design.md", "design/motion.md", "design/components.md",
             "mcp-build.md", "skill-author.md"}
-JSON_KEYS = {"mode", "route", "addons", "read", "tokens", "overlay", "touches", "alt",
+JSON_KEYS = {"mode", "route", "addons", "domains", "read", "tokens", "overlay", "touches", "alt",
              "low_confidence", "default", "lessons", "dropped_directives", "do", "workflow"}
 ROUTES = {"small", "discover", "feature", "large", "bug", "ci-pr", "ui", "data-infra", "optimize",
           "release", "sec-review", "sec-audit", "sec-fix", "handoff", "improve", "skill-eval",
